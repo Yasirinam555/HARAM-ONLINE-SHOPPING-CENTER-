@@ -1,6 +1,171 @@
-
 <!DOCTYPE html>
 <html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HARAM ONLINE SHOPPING CENTER</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f2f5f9;
+color:#17233b;
+}
+header{
+background:#102b50;
+color:white;
+padding:25px 15px;
+text-align:center;
+}
+header h1{font-size:22px;margin:8px}
+nav{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:18px;
+background:#087f8c;
+padding:15px;
+}
+nav a{color:white;text-decoration:none}
+main{max-width:1000px;margin:auto;padding:15px}
+section{
+background:white;
+padding:20px;
+margin-bottom:15px;
+border-radius:12px;
+}
+h2{text-align:center;color:#087f8c}
+input,select,button{
+width:100%;
+padding:14px;
+margin:6px 0;
+border:1px solid #ccc;
+border-radius:8px;
+}
+button{
+background:#087f8c;
+color:white;
+border:none;
+font-size:16px;
+cursor:pointer;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+}
+.item{
+background:#f2f5f9;
+padding:20px 8px;
+text-align:center;
+border-radius:10px;
+}
+.item span{display:block;font-size:32px}
+footer{
+background:#102b50;
+color:white;
+padding:20px;
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>HARAM ONLINE SHOPPING CENTER</h1>
+<p>حرم آن لائن شاپنگ سینٹر</p>
+<p>Pakistan • Saudi Arabia • UAE</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#categories">Categories</a>
+<a href="#customer">Customer</a>
+<a href="#seller">Seller</a>
+</nav>
+
+<main>
+
+<section id="home">
+<h2>خوش آمدید</h2>
+<p style="text-align:center">
+آپ کی پسندیدہ خریداری، ایک ہی جگہ پر
+</p>
+<input id="search" placeholder="مصنوعات تلاش کریں">
+</section>
+
+<section id="categories">
+<h2>Shopping Categories</h2>
+
+<div class="grid" id="items">
+<div class="item"><span>👕</span>Clothes / کپڑے</div>
+<div class="item"><span>👟</span>Shoes / جوتے</div>
+<div class="item"><span>📱</span>Mobiles / موبائل</div>
+<div class="item"><span>🏠</span>Home Items / گھریلو سامان</div>
+<div class="item"><span>🧸</span>Kids Products / بچوں کا سامان</div>
+<div class="item"><span>💻</span>Electronics / الیکٹرانکس</div>
+<div class="item"><span>💄</span>Beauty / بیوٹی</div>
+<div class="item"><span>⌚</span>Accessories / ایکسیسریز</div>
+</div>
+</section>
+
+<section id="customer">
+<h2>Customer Registration</h2>
+<form onsubmit="demo(event)">
+<input required placeholder="Full Name">
+<input required type="tel" placeholder="Mobile Number">
+<input required type="email" placeholder="Email">
+<input required type="password" placeholder="Password">
+<button>Register as Customer</button>
+</form>
+</section>
+
+<section id="seller">
+<h2>Seller Registration</h2>
+<form onsubmit="demo(event)">
+<input required placeholder="Full Name">
+<input required placeholder="Shop Name">
+<input required type="tel" placeholder="Mobile Number">
+<select required>
+<option value="">Select Country</option>
+<option>Pakistan</option>
+<option>Saudi Arabia</option>
+<option>UAE</option>
+</select>
+<input required placeholder="Shop Category">
+<input required placeholder="Shop Address">
+<button>Register as Seller</button>
+</form>
+<p>Registration Fee: Rs. 500</p>
+<p>Commission: 5%</p>
+</section>
+
+</main>
+
+<footer>
+<p>HARAM ONLINE SHOPPING CENTER</p>
+<p>حرم آن لائن شاپنگ سینٹر</p>
+</footer>
+
+<script>
+document.getElementById("search").addEventListener("input",function(){
+let q=this.value.toLowerCase();
+document.querySelectorAll(".item").forEach(function(item){
+item.style.display=item.innerText.toLowerCase().includes(q)?"":"none";
+});
+});
+
+function demo(event){
+event.preventDefault();
+alert("یہ ابتدائی ڈیمو فارم ہے۔");
+}
+</script>
+
+</body>
+</html>"ur">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
